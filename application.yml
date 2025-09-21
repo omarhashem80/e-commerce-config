@@ -1,0 +1,3 @@
+app:
+  jwt:
+    secret: Zy7xP9qL2mT8bV6rY1sE3wK5dH0nF4jQ
